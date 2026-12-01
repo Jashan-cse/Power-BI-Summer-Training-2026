@@ -53,11 +53,11 @@ The completed dashboard contains the following components:
 
 ### Key Performance Indicators (KPIs)
 
-- Total Sales: 4.51M
-- Total Profit: 194.86K
-- Profit Margin: 4.32%
-- Total Orders: 2K
-- Average Orders Value: 3.01K
+- Total Sales
+- Total Profit
+- Profit Margin
+- Total Orders
+- Average Orders Value
 
 ### Data Visualizations
 
